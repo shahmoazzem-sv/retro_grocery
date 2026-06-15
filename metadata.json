@@ -1,0 +1,6 @@
+{
+  "name": "Retro Grocery",
+  "description": "An 8-bit retro-styled note taking app for tracking monthly groceries, auto-calculating expenses, charting cost reports, managing daily todo tasks, and sync options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
